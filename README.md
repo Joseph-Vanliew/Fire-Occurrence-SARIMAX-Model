@@ -27,7 +27,7 @@ Michigan fire data can be found here:
 
 
 ## Motivations
-Efforts in modeling began with an Augmented Dickey-Fuller test to check just how stationery our data was.
+Efforts in modeling began with an Augmented Dickey-Fuller test to check just how stationary our data was.
 
 
 Aggregating the fires into monthly counts allowed for a result below:\
@@ -43,6 +43,6 @@ ACF and PACF plots were used to determine the seasonality of the aggregated mont
 
 Mean MSE over all folds: 1767.3487679521563\
 Mean RMSE over all folds: 41.78849553946296\
-Mean MAE over all folds: 24.937084218581894\
+Mean MAE over all folds: 24.937084218581894
 
 We were granted the best results when we would train the model on the log transformed monthly fire and needed to perform an exponential log transformation to inverse both our forecasted values and our tested and trained values to accurately represent the forecasted and training and testing data accurately for visualization. 
